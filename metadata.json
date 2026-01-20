@@ -1,0 +1,5 @@
+{
+  "name": " Gestor de Visitas Técnicas",
+  "description": "Aplicativo para técnicos de campo realizarem inspeções de qualidade (CPP/CCS - PQFL) com pontuação automática e geração de relatório impresso.",
+  "requestFramePermissions": []
+}

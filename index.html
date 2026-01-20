@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relatório de Visita Técnica - Laticínios Modelo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      @media print {
+        @page {
+          margin: 0;
+          size: A4 portrait;
+        }
+        .no-print {
+          display: none !important;
+        }
+        body {
+          background-color: white !important;
+          padding: 0 !important;
+          margin: 0 !important;
+        }
+        #report-content {
+          width: 210mm !important;
+          margin: 0 !important;
+          padding: 0 !important;
+          box-shadow: none !important;
+        }
+      }
+
+      /* Logo Estável para PDF e Web */
+      .pdf-logo-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 140px;
+        position: relative;
+      }
+      .pdf-logo-text-top {
+        color: #E30613 !important;
+        font-weight: 900;
+        font-size: 8px;
+        text-transform: uppercase;
+        margin-bottom: -2px;
+      }
+      .pdf-logo-box {
+        background: #000 !important;
+        color: #fff !important;
+        padding: 4px 10px;
+        font-weight: 900;
+        font-size: 18px;
+        border-radius: 4px;
+        z-index: 2;
+      }
+
+      /* Tabela de Indicadores Compacta para caber 27 itens em 1 folha */
+      .compact-table td, .compact-table th {
+        padding: 3px 6px !important;
+        line-height: 1.1 !important;
+        border: 1px solid #000 !important;
+      }
+      
+      .loader {
+        border-top-color: #E30613;
+        animation: spinner 1s linear infinite;
+      }
+      @keyframes spinner {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
